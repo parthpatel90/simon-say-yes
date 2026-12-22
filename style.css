@@ -1,40 +1,66 @@
-  body {
-      text-align: center;
-  }
+body {
+    margin: 0;
+    min-height: 100vh;
+    text-align: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    color: #f4f5ff;
+    background-color: #0f1027;
+    background-image:
+        radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 2px),
+        radial-gradient(circle at 50% 55%, #555a8c 0%, #272a52 40%, #0f1027 80%);
+    background-size: 22px 22px, 100% 100%;
+    background-attachment: fixed;
+}
 
-  .btn {
-      height: 200px;
-      width: 200px;
-      border-radius: 20%;
-      border: 10px solid black;
-      margin: 1rem;
-  }
+h1 {
+    margin: 0;
+    padding-top: 2rem;
+    font-size: 2.5rem;
+}
 
-  .btn-container {
-      display: flex;
-      justify-content: center;
-  }
+h2 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    color: #c5c8f0;
+}
 
-  .g {
-      background-color: rgb(15, 148, 15);
-  }
+.btn-container {
+    display: flex;
+    justify-content: center;
+}
 
-  .r {
-      background-color: rgb(212, 24, 24);
-  }
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 1rem;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18),
+        0 14px 30px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+}
 
-  .y {
-      background-color: rgb(255, 255, 0);
-  }
+.g {
+    background-color: rgb(15, 148, 15);
+}
 
-  .b {
-      background-color: rgb(40, 40, 194);
-  }
+.r {
+    background-color: rgb(212, 24, 24);
+}
 
-  .flash {
-      background-color: white;
-  }
+.y {
+    background-color: rgb(255, 255, 0);
+}
 
-  .userFlash {
-      background-color: palevioletred;
-  }
+.b {
+    background-color: rgb(40, 40, 194);
+}
+
+/* Keep these after the color classes so the flash shows */
+.flash {
+    background-color: white;
+}
+
+.userFlash {
+    background-color: palevioletred;
+}
